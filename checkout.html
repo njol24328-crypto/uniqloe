@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout UNIQLO - Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">UNIQLO</a>
+      <button class="menu-toggle" aria-label="Buka menu">Menu</button>
+      <nav class="site-nav">
+        <a href="index.html">Beranda</a>
+        <a href="product.html">Produk</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn">Cari</button>
+        <button class="icon-btn">Akun</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero small-hero">
+      <div class="container hero-content">
+        <span class="eyebrow">Checkout</span>
+        <h1>Selesaikan pesanan Anda dengan mudah.</h1>
+        <p>Isi detail pengiriman, tinjau keranjang, dan konfirmasi pembelian Anda dalam beberapa langkah.</p>
+      </div>
+    </section>
+
+    <section class="section checkout-section">
+      <div class="container checkout-grid">
+        <div class="checkout-card checkout-form-card">
+          <h2>Informasi pengiriman</h2>
+          <form>
+            <label>
+              Nama lengkap
+              <input type="text" placeholder="Nama Anda" />
+            </label>
+            <label>
+              Alamat email
+              <input type="email" placeholder="email@contoh.com" />
+            </label>
+            <label>
+              Alamat pengiriman
+              <input type="text" placeholder="Jalan dan nomor rumah" />
+            </label>
+            <label>
+              Kota
+              <input type="text" placeholder="Kota" />
+            </label>
+            <label>
+              Kode pos
+              <input type="text" placeholder="12345" />
+            </label>
+            <button class="button primary full-width" type="button">Bayar Sekarang</button>
+          </form>
+        </div>
+        <div class="checkout-card summary-card">
+          <div class="summary-header">
+            <h2>Ringkasan pesanan</h2>
+            <p>5 item dalam keranjang</p>
+          </div>
+          <div class="summary-item">
+            <div>
+              <p class="summary-product">U Crew Neck</p>
+              <p class="summary-detail">1 x Rp 199.000</p>
+            </div>
+            <p class="summary-price">Rp 199.000</p>
+          </div>
+          <div class="summary-item">
+            <div>
+              <p class="summary-product">Ultra Stretch Jeans</p>
+              <p class="summary-detail">1 x Rp 349.000</p>
+            </div>
+            <p class="summary-price">Rp 349.000</p>
+          </div>
+          <div class="summary-item">
+            <div>
+              <p class="summary-product">HEATTECH Jacket</p>
+              <p class="summary-detail">1 x Rp 299.000</p>
+            </div>
+            <p class="summary-price">Rp 299.000</p>
+          </div>
+          <div class="summary-total">
+            <span>Total</span>
+            <strong>Rp 847.000</strong>
+          </div>
+          <p class="summary-note">Pengiriman akan dihitung pada langkah berikutnya.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>UNIQLO Indonesia</h3>
+        <p>Checkout sederhana dengan tampilan bersih dan modern.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Beranda</a>
+        <a href="product.html">Produk</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
